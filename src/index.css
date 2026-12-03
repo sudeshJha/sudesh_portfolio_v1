@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  @apply bg-navy font-sans text-slate2 antialiased;
+}
+::selection {
+  background: rgba(94, 234, 212, 0.25);
+  color: #ccd6f5;
+}
