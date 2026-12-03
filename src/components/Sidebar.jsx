@@ -15,7 +15,7 @@ export default function Sidebar({ active }) {
           <a href="#about">Sudesh Jha</a>
         </h1>
         <h2 className="mt-3 text-lg font-medium text-slate1 sm:text-xl">
-          Computer Science Engineering Student | Full Stack Developer
+          Computer Science Engineering Student <br> Full Stack Developer
         </h2>
         <p className="mt-4 max-w-xs leading-normal">
           Hi, I’m Sudesh. I build full-stack web applications and enjoy developing scalable backend systems and intuitive user interfaces. I’m particularly interested in Java, Spring Boot, React, and software engineering.
