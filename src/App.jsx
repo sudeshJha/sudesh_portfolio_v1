@@ -32,7 +32,8 @@ export default function App() {
           <Projects />
           <Contact />
           <footer className="pb-8 text-xs text-slate2">
-            Designed with inspiration from Brittany Chiang’s portfolio.
+            Designed & built by Sudesh Jha. Creating, learning, and growing
+            through every line of code.
           </footer>
         </main>
       </div>
